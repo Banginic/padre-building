@@ -2,7 +2,7 @@
 
 import SectionHeading from "@/components/share/SectionHeading";
 import { motion } from "framer-motion";
-import heroImage from "@/public/images/hero1.jpg";
+
 import Image from "next/image";
 
 function AboutSection() {
@@ -17,14 +17,7 @@ function AboutSection() {
     <section id="about" className="section-pad bg-background">
       <div className="mx-auto grid max-w-[1380px] gap-14 px-5 lg:grid-cols-[1.05fr_.95fr] lg:px-8">
         <motion.div {...fade} className="relative">
-          <Image
-            src={heroImage}
-            alt="Équipe Archicarte sur un chantier"
-            width={1920}
-            height={1280}
-            loading="lazy"
-            className="aspect-[4/5] w-full object-cover md:aspect-[5/4] lg:aspect-[4/5] rounded-2xl"
-          />
+        
         </motion.div>
         <div className="flex flex-col justify-center">
           <SectionHeading

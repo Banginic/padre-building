@@ -10,9 +10,8 @@ const archivo = Archivo({ subsets: ["latin"], weight: ["400", "500", "800"] });
 
 // Edit the copy here (swap to French if needed)
 const content = {
-  lines: ["Built to last.", "Delivered on schedule."],
-  text: "From family homes to commercial complexes, our engineers and site crews take your project from drawings to handover.",
-
+lines: ["Conçus pour durer.", "Livrés dans les délais."],
+text: "Des maisons individuelles aux complexes commerciaux, nos ingénieurs et nos équipes de chantier vous accompagnent de la conception des plans jusqu'à la livraison de votre projet.",
 };
 
 const NAVY = "#1B2A3A";
@@ -20,10 +19,10 @@ const NAVY = "#1B2A3A";
 export default function Hero() {
   const reduce = useReducedMotion();
   const slides = [
-    { src: "/logo.png", alt: "", caption: "Logo" },
-    { src: "/logo.png", alt: "", caption: "Logo" },
-    { src: "/logo.png", alt: "", caption: "Logo" },
-    { src: "/logo.png", alt: "", caption: "Logo" },
+    { src: "/hero/hero1.png", alt: "/hero1.png", caption: "PHOTO 1" },
+    { src: "/hero/hero2.png", alt: "/hero2.png", caption: "PHOTO 2" },
+    { src: "/hero/hero3.png", alt: "/hero3.png", caption: "PHOTO 3" },
+    { src: "/hero/hero4.png", alt: "/hero4.png", caption: "PHOTO 4" },
   ];
 
   return (
@@ -36,10 +35,10 @@ export default function Hero() {
         color: NAVY,
       }}
     >
-      <div className="mx-auto grid min-h-[90vh] max-w-6xl items-center gap-12 px-6 py-20 lg:grid-cols-2 lg:px-12">
+      <div className="mx-auto grid min-h-[90vh] max-w-6xl 2xl:max-w-7xl items-center gap-12 px-6 py-20 lg:grid-cols-2 lg:px-12">
         {/* text */}
         <div className="pt-24 lg:pt-0">
-          <h1 className="text-5xl font-medium font-display leading-[1.02] text-center lg:text-left tracking-tight sm:text-6xl xl:text-7xl">
+          <h1 className="text-5xl font-medium font-display leading-[1.02] text-center lg:text-left tracking-tight sm:text-5xl 2xl:text-6xl">
             {content.lines.map((line, i) => (
               <span key={line} className="block overflow-hidden pb-1">
                 <motion.span

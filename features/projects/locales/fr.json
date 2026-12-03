@@ -1,0 +1,22 @@
+
+{
+  "projects": "Projets",
+  "addProject": "Ajouter un projet",
+  "projectFormTitle": "Ajouter un nouveau projet",
+  "projectFormSubtitle": "Ajoutez de nouveaux projets à l'aide du formulaire ci-dessous.",
+  "projectName": "Nom du projet",
+  "description": "Description",
+  "descriptionPlaceholder": "Saisissez une brève description",
+  "clear": "Effacer",
+  "save": "Enregistrer",
+  "projectDetails": "Détails du projet",
+  "edit": "Modifier",
+  "delete": "Supprimer",
+  "editFormTitle": "Modifier votre projet",
+  "editFormSubtitle": "Modifiez votre projet à l'aide du formulaire ci-dessous.",
+  "reset": "Réinitialiser",
+  "update": "Mettre à jour",
+  "saving": "Enregistrement...",
+  "updating": "Mise à jour..."
+}
+

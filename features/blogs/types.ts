@@ -1,0 +1,24 @@
+import { APIResponse, PaginationType } from "@/models/types";
+
+export interface BlogType {
+  id: string;
+  title: string;
+  author: string;
+  body: string;
+  photo: string;
+  slug: string;
+  createdAt: Date;
+  updatedAt: Date;
+}
+
+export interface BlogTypes extends APIResponse {
+  data: BlogType[] | [];
+  pagination?: PaginationType
+}
+
+export interface BlogsSearchParamsType {
+    limit?: number;
+    page?: number;
+    category?: string;
+    search?: string;
+}

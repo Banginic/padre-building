@@ -1,0 +1,12 @@
+{
+
+    "delete": "Delete",
+    "addPhotoState": "Add photo using the form below",
+    "clear": "Clear",
+    "save": "Save",
+    "categories" : "Categories",
+    "addCategory": "Add category",
+    "addCategoryState": "Add new category using the form below",
+    "name" : "name",
+    "namePlaceholder": "Enter category name"
+}

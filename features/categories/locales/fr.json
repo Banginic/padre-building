@@ -1,0 +1,13 @@
+{
+
+  "delete": "Supprimer",
+  "addPhotoState": "Ajoutez une photo à l’aide du formulaire ci-dessous",
+  "clear": "Effacer",
+  "save": "Enregistrer",
+   "categories": "Catégories",
+  "addCategory": "Ajouter une catégorie",
+  "addCategoryState": "Ajoutez une nouvelle catégorie à l’aide du formulaire ci-dessous",
+  "name": "Nom",
+  "namePlaceholder": "Saisissez le nom de la catégorie"
+
+}

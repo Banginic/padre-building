@@ -1,0 +1,20 @@
+{
+    "projects": "Projects",
+    "addProject": "Add project",
+    "projectFormTitle": "Add new project",
+    "projectFormSubtitle": "Add new projects using the form below.",
+    "projectName": "Project Name",
+    "description": "Description",
+    "descriptionPlaceholder": "Enter a brief description",
+    "clear": "Clear",
+    "save": "Save",
+    "projectDetails": "Project Details",
+    "edit": "Edit",
+    "delete": "Delete",
+    "editFormTitle": "Edit your project",
+    "editFormSubtitle": "Edit your project using the form below.",
+    "reset": "Reset",
+    "update": "Update",
+    "saving": "Saving...",
+    "updating": "Updating..."
+}

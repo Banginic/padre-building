@@ -1,0 +1,18 @@
+{
+  "news": "Actualités",
+  "createNews": "Créer une actualité",
+  "title": "Titre",
+  "newsBody": "Contenu de l’actualité",
+  "edit": "Modifier",
+  "status": "Statut",
+  "active": "Actif",
+  "notActive": "Inactif",
+  "newsDetails": "Détails de l’actualité",
+  "delete": "Supprimer",
+  "createNewsState": "Ajoutez une actualité à l’aide du formulaire ci-dessous",
+  "subject": "Objet",
+  "subjectPlaceholder": "Saisissez l’objet",
+  "newsBodyPlaceholder": "Saisissez le contenu de l’actualité",
+  "clear": "Effacer",
+  "save": "Enregistrer"
+}

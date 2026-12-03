@@ -1,0 +1,19 @@
+{
+    
+    "home": "Dashboard",
+    "products": "Products",
+    "messages": "Messages",
+    "registrations": "Registrations",
+    "news": "News",
+    "blogs": "Blogs",
+    "employees": "Employees",
+    "partners": "Partners",
+    "gallery": "Gallery",
+    "categories": "Categories",
+    "admins": "Admins",
+    "testimonials": "Testimonials",
+    "settings": "Settings",
+    "logOut": "Log out",
+    "projects": "Projects",
+    "onLineCourses": "Online courses"
+}

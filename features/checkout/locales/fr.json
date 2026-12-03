@@ -1,0 +1,14 @@
+{
+"clear": "Effacer",
+"close": "Fermer",
+"send": "Envoyer",
+"products": "Produits",
+"proceedToCheckout": "Passer à la caisse",
+"emptyTitle": "Oups, le panier est vide",
+"emptyDescription": "Veuillez ajouter des articles pour continuer",
+"addProduct": "Ajouter un produit",
+"subtract": "Retirer ou diminuer la quantité",
+"add": "Ajouter ou augmenter la quantité",
+"proceed": "Continuer",
+"clearCart": "Vider le panier"
+}

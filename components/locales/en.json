@@ -1,0 +1,15 @@
+{
+   "see" : "View",
+   "edit": "Edit",
+   "delete": "Delete",
+   "back": "Back",
+   "copy": "Copy",
+   "copied": "Copied",
+   "cancel": "Cancel",
+   "deletePrompt": "This process is not reversible",
+   "deleting": "Deleting..",
+   "errorPrompt": "Check your internet and try again later",
+   "retry": "Retry",
+   "loading": "Loading...",
+   "share": "Share"
+}

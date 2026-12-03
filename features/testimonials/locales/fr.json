@@ -1,0 +1,14 @@
+{
+  "testimonials": "Témoignages",
+  "addTestimonials": "Ajouter un témoignage",
+  "delete": "Supprimer",
+  "addTestimonialState": "Ajoutez un témoignage à l’aide du formulaire ci-dessous",
+  "name": "Nom",
+  "profession": "Organisation / Profession",
+  "professionPlaceholder": "Musicien, infirmier, artiste...",
+  "rating": "Évaluation",
+  "body": "Contenu du témoignage",
+  "bodyPlaceholder": "Saisissez le contenu du témoignage",
+    "clear": "Effacer",
+  "save": "Enregistrer"
+}

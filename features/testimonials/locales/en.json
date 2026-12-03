@@ -1,0 +1,14 @@
+{
+    "testimonials" : "Testimonials",
+    "addTestimonials" : "Add testimonial",
+    "delete": "Delete",
+    "addTestimonialState" : "Add testimonial using the form below",
+    "name": "Name",
+    "profession": "Organisation / Profession",
+    "professionPlaceholder": "Musicien, Nurse, artiste...",
+    "rating": "Rating",
+    "body": "Testimonial Body",
+    "bodyPlaceholder": "Enter the body",
+    "clear": "Clear",
+    "save": "Save"
+}

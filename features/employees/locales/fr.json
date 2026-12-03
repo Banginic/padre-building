@@ -1,0 +1,22 @@
+{
+    "employees": "Employés",
+    "employeeDetails": "Détails de l'employé",
+    "addEmployee": "Ajouter un employé",
+    "name": "Nom",
+    "phone": "Téléphone",
+    "status": "Statut",
+    "salary": "Salaire",
+    "email": "Email",
+    "dateHired": "Date d'embauche",
+    "fullName": "Nom complet",
+    "baseSalary": "Salaire de base",
+    "role": "Rôle",
+    "clear": "Effacer",
+    "save": "Enregistrer",
+    "totalRevenue": "Revenu total",
+    "totalServices": "Total des services",
+    "edit": "Modifier",
+    "delete": "Supprimer",
+    "active": "Actif",
+    "notActive": "Inactif"
+}

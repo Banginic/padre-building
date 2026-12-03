@@ -1,0 +1,15 @@
+{
+  "see": "Voir",
+  "edit": "Modifier",
+  "delete": "Supprimer",
+  "back": "Retour",
+  "copy": "Copier",
+  "copied": "Copié",
+  "cancel": "Annuler",
+  "deletePrompt": "Cette action est irréversible",
+  "deleting": "Suppression...",
+  "errorPrompt": "Vérifiez votre connexion Internet et réessayez plus tard",
+  "retry": "Réessayer",
+  "loading": "Chargement...",
+  "share": "Partager"
+}

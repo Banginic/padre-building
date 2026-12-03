@@ -1,0 +1,19 @@
+{
+    "blogs": "Blogs",
+    "addBlog": "Add blog",
+    "addBlogState": "Add new blog using the form below",
+    "title": "Title",
+    "titlePlaceholder": "Enter blog title",
+    "bodyPlaceholder": "Enter a blog body",
+    "author": "Author",
+    "blogDetails": "Blog Details",
+    "edit": "Edit",
+    "delete": "Delete",
+    "blogBody": "Blog body",
+    "updateBlog": "Update blog",
+    "updateBlogState": "Update blog using the form below",
+    "clear": "Clear",
+    "reset": "Reset",
+    "update": "Update",
+    "save": "Save"
+}

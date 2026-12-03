@@ -1,0 +1,18 @@
+{
+    "news": "News",
+    "createNews": "Create news",
+    "title": "Title",
+    "newsBody": " News Body", 
+    "edit": "Edit",
+    "status": "Status",
+    "active": "Active",
+    "notActive": "Not active",
+    "newsDetails": "News Details",
+    "delete": "Delete",
+    "createNewsState": "Add news using the form below",
+    "subject": "Subject",
+    "subjectPlaceholder": "Enter subject",
+    "newsBodyPlaceholder": "Enter news body",
+    "clear": "Clear",
+    "save": "Save"
+}

@@ -1,0 +1,14 @@
+{
+    "clear": "Clear",
+    "close": "Close",
+    "send": "Send",
+    "products": "Products",
+    "proceedToCheckout": "Proceed to checkout",
+    "emptyTitle": "Oops empty basket",
+    "emptyDescription": "Please add some items to continue",
+    "addProduct": "Add product",
+    "subtract": "Remove or subtract quanity",
+    "add": "Add or increase qauntity",
+    "proceed": "Proceed",
+    "clearCart": "Clear cart"
+}

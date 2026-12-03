@@ -1,0 +1,19 @@
+{
+  "blogs": "Blogs",
+  "addBlog": "Ajouter un blog",
+  "addBlogState": "Ajoutez un nouveau blog à l’aide du formulaire ci-dessous",
+  "title": "Titre",
+  "titlePlaceholder": "Saisissez le titre du blog",
+  "bodyPlaceholder": "Saisissez le contenu du blog",
+  "author": "Auteur",
+  "blogDetails": "Détails du blog",
+  "edit": "Modifier",
+  "delete": "Supprimer",
+  "blogBody": "Contenu du blog",
+  "updateBlog": "Modifier le blog",
+  "updateBlogState": "Modifiez le blog à l’aide du formulaire ci-dessous",
+  "clear": "Effacer",
+  "reset": "Réinitialiser",
+  "update": "Mettre à jour",
+  "save": "Enregistrer"
+}

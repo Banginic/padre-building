@@ -1,0 +1,22 @@
+{
+    "employees": "Employees",
+    "employeeDetails": "Employee Details",
+    "addEmployee": "Add Employee",
+    "name": "Name",
+    "phone": "Phone",
+    "status": "Status",
+    "salary": "Salary",
+    "email": "Email",
+    "dateHired": "Date Hired",
+    "fullName": "Full Name",
+    "baseSalary": "Base Salary",
+    "role": "Role",
+    "clear": "Clear",
+    "save": "Save",
+    "totalRevenue": "Total Revenue",
+    "totalServices": "Total Services",
+    "edit": "Edit",
+    "delete": "Delete",
+    "active": "Active",
+    "notActive": "Not Active"
+}

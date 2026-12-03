@@ -1,0 +1,21 @@
+{
+  "name": "PADRE BUILDING",
+  "short_name": "PADRE BUILDING",
+"description": "PADRE BUILDING – Votre partenaire de confiance en construction, bâtiment et travaux publics. Découvrez notre expertise et nos solutions pour concrétiser vos projets.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#818cf8",
+  "icons": [
+    {
+      "src": "/logo.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/logo.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

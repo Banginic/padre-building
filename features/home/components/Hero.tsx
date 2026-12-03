@@ -37,7 +37,7 @@ export default function Hero() {
     >
       <div className="mx-auto grid min-h-[90vh] max-w-6xl 2xl:max-w-7xl items-center gap-12 px-6 py-20 lg:grid-cols-2 lg:px-12">
         {/* text */}
-        <div className="pt-24 lg:pt-0">
+        <div className="pt-16 lg:pt-0">
           <h1 className="text-5xl font-medium font-display leading-[1.02] text-center lg:text-left tracking-tight sm:text-5xl 2xl:text-6xl">
             {content.lines.map((line, i) => (
               <span key={line} className="block overflow-hidden pb-1">

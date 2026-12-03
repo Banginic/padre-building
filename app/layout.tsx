@@ -18,7 +18,7 @@ const structuredData = [
 ];
 
 export const viewport = {
-  themeColor: "#e05d38",
+  themeColor: "#818cf8",
 };
 const bodyFont = localFont({
   src: [
